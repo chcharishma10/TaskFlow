@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+backend/.venv/
+*.db
+
+# JavaScript
+node_modules/
+frontend/node_modules/
+frontend/dist/
+coverage/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local Codex workspace metadata
+.agents/
+.codex/
+outputs/
+work/
